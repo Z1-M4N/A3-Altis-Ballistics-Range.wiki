@@ -1,5 +1,5 @@
 ## Description
-The rifle range implemented is ranged out to 1600 meters in 100 meter gradations. There are moving targets ranged at 300 and 600 meters at walk, run, and sprinting speeds to simulate common combat distances.
+Standard Targets are ranged out to 1600 meters in 100 meter gradations. There are moving targets ranged at 300 and 600 meters at walk, run, and sprinting speeds.
 
 ## Features
 * Range signage viewable at distance
