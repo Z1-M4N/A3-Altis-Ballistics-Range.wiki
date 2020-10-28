@@ -8,6 +8,7 @@ Ideally, a player should not be able to see or interact with a half-finished fea
 ## Preamble
 The in-game briefing/notes etc. will be transplanted here so it will easier to keep track of functionality for development should this project be on hold indefinitely.
 
-The map was originally meant to be "Arsenal V2.0" of sorts, as at the time, the default arsenal and the ACE arsenal were bugged and were not functional. They also lacked convenient ways to test weapon systems on a variety of targets.
+The map was originally meant to be "Arsenal V2.0" of sorts, as at the time, the default arsenal and the ACE arsenal were bugged and not functioning properly. They also lacked convenient ways to test weapon systems on a variety of targets.
 
-The resulting intention of this map folds in instructor training activities to weapons testing; Easy-access to features without requiring Zeus being the forefront of most of the developer mindset: drop the file into a server, host, and let it run.
+The intention of this map folds in both instructor training activities and weapons testing; Easy-access to features without requiring Zeus being the forefront of most of the developer mindset: drop the file into a server, host, and let it run.
+
